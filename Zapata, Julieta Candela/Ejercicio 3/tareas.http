@@ -1,0 +1,19 @@
+@url = http://localhost:3000
+
+###
+POST {{url}}/tareas
+Content-Type: application/json
+
+{
+  "nombre": "Acomodar la pieza",
+  "completada": true
+}
+###
+
+GET {{url}}/tareas
+###
+
+GET {{url}}/tareas/filtrar?completada=true
+###
+
+GET {{url}}/tareas/filtrar?completada=false
