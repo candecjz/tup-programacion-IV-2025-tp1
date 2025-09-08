@@ -1,0 +1,12 @@
+@url = http://localhost:3000
+
+### Obtener calculos
+GET {{url}}/calculos
+### Guardar calculo
+POST {{url}}/calcular
+Content-Type: application/json
+
+{
+    "base": 5,
+    "altura": 5
+}
